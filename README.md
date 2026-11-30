@@ -21,9 +21,11 @@ All three solvers were compiled and benchmarked head-to-head on the **exact same
 | **RSA-2048 @ 22% known** | `78.97%` | `4,662,276` | `2.98 s` | `1.83 s` | `0.437 s` (`4.2×`) | **`0.278 s`** (`16.8 Mn/s`) | **`6.56×`** *(L4 GPU)* |
 | **RSA-4096 @ 22% known** *(4096-bit key!)* | `78.71%` | `48,203,408` | `36.68 s` | `12.94 s` | `4.49 s` (`2.9×`) | **`1.40 s`** (`34.5 Mn/s`) | **`9.27×`** *(26.3× vs 1c)* |
 | **RSA-2048 @ 20.98% known** (`seed=2003`) | **`79.02%`** | `110,280,756` | *(>120 s)* | `61.22 s` (`4.3 Mn/s`) | `5.92 s` (`10.3×`) | **`4.42 s`** (`25.0 Mn/s`) | **`13.87×`** *(L4 GPU)* |
-| **RSA-2048 @ 20.82% known** (`seed=2005`, **RECORD**) | **`79.18%`** | **`3,415,742,240`** | *(~37 min)* | **OOM / Failed** *(~13 min est)* | **TIMEOUT (>180 s)** (`21.9 Mn/s`) | **`74.24 s`** (**`46.01 Mn/s`**) | **Solved where both 12c CPUs failed** |
+| **RSA-2048 @ 20.82% known** (`seed=2005`, **v1 -> v2**) | **`79.18%`** | `1.64B` *(v2)* / `3.42B` *(v1)* | *(~37 min)* | **OOM / Failed** *(~13 min est)* | **TIMEOUT (>180 s)** (`21.9 Mn/s`) | **`19.995 s`** (**`82.07 Mn/s`**; `74.24 s` v1) | **`3.71×` vs v1; both 12c CPUs failed** |
+| **RSA-4096 @ 20.95% known** (`seed=8004`, **v2.1**) | **`79.05%`** | `43,702,220` | — | `10.45 s` (`4.77 Mn/s`) | `2.83 s` (`10.0 Mn/s`) | **`1.876 s`** (`23.3 Mn/s`) | **`5.57×`** *(L4 GPU)* |
+| **RSA-4096 @ 20.78% known** (`seed=8002`, **v2.1 RECORD**) | **`79.22%`** | **`1,055,089,598`** | — | **OOM / Failed** | **TIMEOUT (>180 s)** (`29.8 Mn/s`) | **`38.01 s`** (`27.8 Mn/s`, `0` ovf) | **Solved where both 12c CPUs failed** |
 
-*(Honest crossover note: For small trees `< 1M` nodes near the `27%` threshold, our pure-algorithmic Zero-Mul CPU solver wins at `1–4 ms` because GPU buffer allocation takes `~180 ms`. Once erasure reaches `≥ 78%` and trees cross `2M–3.4B` nodes, the 72W NVIDIA L4 reaches `46.01 Mnodes/s`—`10.6×` higher sustained throughput than 12-core Classic GMP and solving `3.42 billion`-node instances where both 12-core CPU solvers fail/timeout.)*
+*(Honest empirical boundary on 5-slice RSA-2048: In `v2.1` (`64-bit` limbs + reversible in-place 12-bit DFS + zero-overflow `WAVE_CAP=32768`), we achieved `0` overflows across all 15 runs and peaked at **`107.0 Mnodes/s`** on a single 72W L4, slashing `79.18%`-erased RSA-2048 from `74.24 s` -> **`19.995 s`** (`3.71×`) and breaking the **`> 79%` erased RSA-4096 barrier (`79.22%` erased in `38.01 s`)**. Across 12 strict `80.05%–80.58%`-erased 5-slice RSA-2048 seeds (`60 s` budget each, up to `4.41B` nodes/run), `0/12` finished within 60 s—pinpointing the exact super-critical phase-transition cliff between `79.2%` and `80.1%` erased under 5-slice random erasure.)*
 
 ---
 

@@ -1,0 +1,308 @@
+{
+  "v2_recheck_seed2005.json": {
+    "solved": true,
+    "timed_out": false,
+    "overflowed": false,
+    "device": "NVIDIA L4",
+    "rsa_bits": 2048,
+    "total_nodes": 1640979350,
+    "peak_frontier": 6409060,
+    "elapsed_s": 19.99514,
+    "mnodes_per_sec": 82.069,
+    "p_hex": "c7691992bb288fea652b142abca8e5f517f11a8ac4abf0ada8b8d0c191fe710c55cc5d616e736004c194cd4e28a64a15ce9562fc814297bccf3bcbb2ea20d69f060fb4dbf2e2e083fde2dfc709984e9799359b3699408f87385fcabd6f12bbaee3aeb30e796319f158e62fd8bbacb7e90aa6453f95c43054d031f0fbc96d7ab1",
+    "q_hex": "ebd2f78c1f78eafdaaacf5ae4d812a2432a6a300394f635b76fb66e635c62f4b6cb360aa2e7a82c17e0cb49451cf9056aaa4f008ad944f0ceb270e4273aaeae08db4a13e04cb788c3731936a228f7d5b979ba5b254a0941bb93f53d645ba422d0c70d625eb12d315e056f073ac39f6e6031dd09cba422f7d46d273d347ce4849",
+    "decrypted_plaintext": "COLD-BOOT RSA-2048 DECRYPTED AT 20% KNOWN BITS (80% ERASED)!",
+    "actual_delta": 0.2082,
+    "erased_pct": 79.18,
+    "k_recovery_ms": 76.94,
+    "total_end_to_end_s": 20.07208,
+    "total_nodes_all_orderings": 1640979350
+  },
+  "barrier_results_v2.json": [
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.195,
+      "mask_seed": 4001,
+      "actual_erased_pct": 80.86,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": false,
+        "overflowed": true,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 937133328,
+        "peak_frontier": 8389247,
+        "elapsed_s": 12.81237,
+        "mnodes_per_sec": 73.143,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.195,
+      "mask_seed": 4003,
+      "actual_erased_pct": 80.37,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 13065469736,
+        "peak_frontier": 8355544,
+        "elapsed_s": 181.31484,
+        "mnodes_per_sec": 72.06,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.195,
+      "mask_seed": 4004,
+      "actual_erased_pct": 81.38,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": false,
+        "overflowed": true,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 477270674,
+        "peak_frontier": 8415152,
+        "elapsed_s": 12.78846,
+        "mnodes_per_sec": 37.32,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.195,
+      "mask_seed": 4005,
+      "actual_erased_pct": 80.6,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 870727476,
+        "peak_frontier": 4194964,
+        "elapsed_s": 180.32242,
+        "mnodes_per_sec": 4.829,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.195,
+      "mask_seed": 4006,
+      "actual_erased_pct": 81.3,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": false,
+        "overflowed": true,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 1228154868,
+        "peak_frontier": 8410388,
+        "elapsed_s": 11.47837,
+        "mnodes_per_sec": 106.997,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.195,
+      "mask_seed": 4008,
+      "actual_erased_pct": 80.44,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 1940763636,
+        "peak_frontier": 8379424,
+        "elapsed_s": 181.42908,
+        "mnodes_per_sec": 10.697,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.188,
+      "mask_seed": 5002,
+      "actual_erased_pct": 81.45,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": false,
+        "overflowed": true,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 823851408,
+        "peak_frontier": 4236992,
+        "elapsed_s": 14.87614,
+        "mnodes_per_sec": 55.381,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.188,
+      "mask_seed": 5003,
+      "actual_erased_pct": 81.27,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 2982914892,
+        "peak_frontier": 8393856,
+        "elapsed_s": 181.03952,
+        "mnodes_per_sec": 16.477,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.188,
+      "mask_seed": 5004,
+      "actual_erased_pct": 81.49,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 10633075008,
+        "peak_frontier": 8383888,
+        "elapsed_s": 180.05372,
+        "mnodes_per_sec": 59.055,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.188,
+      "mask_seed": 5005,
+      "actual_erased_pct": 81.98,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": false,
+        "overflowed": true,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 1325351420,
+        "peak_frontier": 8392800,
+        "elapsed_s": 13.58277,
+        "mnodes_per_sec": 97.576,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 4096,
+      "target_delta": 0.205,
+      "mask_seed": 6000,
+      "actual_erased_pct": 79.83,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": false,
+        "overflowed": true,
+        "device": "NVIDIA L4",
+        "rsa_bits": 4096,
+        "total_nodes": 256994698,
+        "peak_frontier": 8388672,
+        "elapsed_s": 34.42576,
+        "mnodes_per_sec": 7.465,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 4096,
+      "target_delta": 0.205,
+      "mask_seed": 6001,
+      "actual_erased_pct": 79.9,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": false,
+        "overflowed": true,
+        "device": "NVIDIA L4",
+        "rsa_bits": 4096,
+        "total_nodes": 400431974,
+        "peak_frontier": 4186688,
+        "elapsed_s": 12.78672,
+        "mnodes_per_sec": 31.316,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 4096,
+      "target_delta": 0.205,
+      "mask_seed": 6002,
+      "actual_erased_pct": 79.76,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 4096,
+        "total_nodes": 2091005612,
+        "peak_frontier": 4197496,
+        "elapsed_s": 180.37793,
+        "mnodes_per_sec": 11.592,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 4096,
+      "target_delta": 0.205,
+      "mask_seed": 6003,
+      "actual_erased_pct": 79.47,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 4096,
+        "total_nodes": 2236230282,
+        "peak_frontier": 2113728,
+        "elapsed_s": 180.11022,
+        "mnodes_per_sec": 12.416,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 4096,
+      "target_delta": 0.205,
+      "mask_seed": 6004,
+      "actual_erased_pct": 79.28,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": false,
+        "overflowed": true,
+        "device": "NVIDIA L4",
+        "rsa_bits": 4096,
+        "total_nodes": 400801818,
+        "peak_frontier": 8386048,
+        "elapsed_s": 8.87271,
+        "mnodes_per_sec": 45.172,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    }
+  ]
+}

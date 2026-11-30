@@ -1,0 +1,351 @@
+{
+  "barrier_results_v2.json": [
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7002,
+      "actual_erased_pct": 80.44,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 4353386784,
+        "peak_frontier": 526320,
+        "elapsed_s": 60.02426,
+        "mnodes_per_sec": 72.527,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7003,
+      "actual_erased_pct": 80.39,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 755282286,
+        "peak_frontier": 524288,
+        "elapsed_s": 60.02268,
+        "mnodes_per_sec": 12.583,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7004,
+      "actual_erased_pct": 80.47,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 2823520140,
+        "peak_frontier": 282000,
+        "elapsed_s": 60.02186,
+        "mnodes_per_sec": 47.042,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7005,
+      "actual_erased_pct": 80.27,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 3706844272,
+        "peak_frontier": 305152,
+        "elapsed_s": 60.019,
+        "mnodes_per_sec": 61.761,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7008,
+      "actual_erased_pct": 80.58,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 2433310000,
+        "peak_frontier": 514048,
+        "elapsed_s": 60.0256,
+        "mnodes_per_sec": 40.538,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7009,
+      "actual_erased_pct": 80.35,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 707884752,
+        "peak_frontier": 262144,
+        "elapsed_s": 60.012,
+        "mnodes_per_sec": 11.796,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7011,
+      "actual_erased_pct": 80.55,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 2445901040,
+        "peak_frontier": 2048120,
+        "elapsed_s": 60.01067,
+        "mnodes_per_sec": 40.758,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7012,
+      "actual_erased_pct": 80.32,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 3285670576,
+        "peak_frontier": 1048064,
+        "elapsed_s": 60.01551,
+        "mnodes_per_sec": 54.747,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7014,
+      "actual_erased_pct": 80.05,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 3524502940,
+        "peak_frontier": 524288,
+        "elapsed_s": 60.01381,
+        "mnodes_per_sec": 58.728,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7015,
+      "actual_erased_pct": 80.39,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 2293550522,
+        "peak_frontier": 524288,
+        "elapsed_s": 60.02219,
+        "mnodes_per_sec": 38.212,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7017,
+      "actual_erased_pct": 80.47,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 949397610,
+        "peak_frontier": 524160,
+        "elapsed_s": 60.00766,
+        "mnodes_per_sec": 15.821,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 2048,
+      "target_delta": 0.2,
+      "mask_seed": 7023,
+      "actual_erased_pct": 80.19,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 2048,
+        "total_nodes": 4413998414,
+        "peak_frontier": 524288,
+        "elapsed_s": 60.02311,
+        "mnodes_per_sec": 73.538,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 4096,
+      "target_delta": 0.208,
+      "mask_seed": 8000,
+      "actual_erased_pct": 79.01,
+      "gpu_v2": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 4096,
+        "total_nodes": 871452938,
+        "peak_frontier": 524288,
+        "elapsed_s": 60.27243,
+        "mnodes_per_sec": 14.459,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 4096,
+      "target_delta": 0.208,
+      "mask_seed": 8002,
+      "actual_erased_pct": 79.22,
+      "gpu_v2": {
+        "solved": true,
+        "timed_out": false,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 4096,
+        "total_nodes": 1055089598,
+        "peak_frontier": 524288,
+        "elapsed_s": 38.00976,
+        "mnodes_per_sec": 27.758,
+        "p_hex": "b7c6f9aa9a1dfac40445af0491d644844a8f8e618cb298dda717f50a7dc5226ef094cd4b002b68c8806aab3ffd83b569d78217876fdc53859088f20a05dbb51a0e8a1ab6642c2eb6b450d4a77def588b3ce1b34701879c0570cc76289bd7f38b3ddab6b5edb6ce2f0d8eb596c8965f789eb22b5a9059e86a9d97fce60131d9b69d4615766cd44f91fda536a3a434d6f9e7fb3f46c9374388167dd69a83f614dc87a152f460ca36fe3d3db70b0d99ed2025318bf27b8859751414f6b506d002dba02bff2f31bfa6af28b58ab4d47a9a78c4e08e67b822b63b4e6980ee651011cb0b8e90e9f6466d5fdae85d0928398f9f4ba71ab7ac0504a56cc6be1805fdf80d",
+        "q_hex": "ebd2f78c1f78eafdaaacf5ae4d812a2432a6a300394f635b76fb66e635c62f4b6cb360aa2e7a82c17e0cb49451cf9056aaa4f008ad944f0ceb270e4273aaeae08db4a13e04cb788c3731936a228f7d5b979ba5b254a0941bb93f53d645ba422d0c70d625eb12d315e056f073ac39f6e6031dd09cba422f7d46d273d347ce476947691992bb288fea652b142abca8e5f517f11a8ac4abf0ada8b8d0c191fe710c55cc5d616e736004c194cd4e28a64a15ce9562fc814297bccf3bcbb2ea20d69f060fb4dbf2e2e083fde2dfc709984e9799359b3699408f87385fcabd6f12bbaee3aeb30e796319f158e62fd8bbacb7e90aa6453f95c43054d031f0fbc96d79af",
+        "decrypted_plaintext": "COLD-BOOT RSA-4096 DECRYPTED AT 20% KNOWN BITS (79% ERASED)!",
+        "actual_delta": 0.2078,
+        "erased_pct": 79.22,
+        "k_recovery_ms": 147.96,
+        "total_end_to_end_s": 38.15772,
+        "total_nodes_all_orderings": 1055089598
+      },
+      "zeromul_v2_cpu_mc": {
+        "solved": false,
+        "timed_out": true,
+        "overflowed": false,
+        "device": "CPU_ZEROMUL_V2_64B_12T",
+        "rsa_bits": 4096,
+        "total_nodes": 5369848036,
+        "peak_frontier": 1060560,
+        "elapsed_s": 180.04958,
+        "mnodes_per_sec": 29.824,
+        "p_hex": "",
+        "q_hex": ""
+      }
+    },
+    {
+      "rsa_bits": 4096,
+      "target_delta": 0.208,
+      "mask_seed": 8004,
+      "actual_erased_pct": 79.05,
+      "gpu_v2": {
+        "solved": true,
+        "timed_out": false,
+        "overflowed": false,
+        "device": "NVIDIA L4",
+        "rsa_bits": 4096,
+        "total_nodes": 43702220,
+        "peak_frontier": 196608,
+        "elapsed_s": 1.87572,
+        "mnodes_per_sec": 23.299,
+        "p_hex": "b7c6f9aa9a1dfac40445af0491d644844a8f8e618cb298dda717f50a7dc5226ef094cd4b002b68c8806aab3ffd83b569d78217876fdc53859088f20a05dbb51a0e8a1ab6642c2eb6b450d4a77def588b3ce1b34701879c0570cc76289bd7f38b3ddab6b5edb6ce2f0d8eb596c8965f789eb22b5a9059e86a9d97fce60131d9b69d4615766cd44f91fda536a3a434d6f9e7fb3f46c9374388167dd69a83f614dc87a152f460ca36fe3d3db70b0d99ed2025318bf27b8859751414f6b506d002dba02bff2f31bfa6af28b58ab4d47a9a78c4e08e67b822b63b4e6980ee651011cb0b8e90e9f6466d5fdae85d0928398f9f4ba71ab7ac0504a56cc6be1805fdf80d",
+        "q_hex": "ebd2f78c1f78eafdaaacf5ae4d812a2432a6a300394f635b76fb66e635c62f4b6cb360aa2e7a82c17e0cb49451cf9056aaa4f008ad944f0ceb270e4273aaeae08db4a13e04cb788c3731936a228f7d5b979ba5b254a0941bb93f53d645ba422d0c70d625eb12d315e056f073ac39f6e6031dd09cba422f7d46d273d347ce476947691992bb288fea652b142abca8e5f517f11a8ac4abf0ada8b8d0c191fe710c55cc5d616e736004c194cd4e28a64a15ce9562fc814297bccf3bcbb2ea20d69f060fb4dbf2e2e083fde2dfc709984e9799359b3699408f87385fcabd6f12bbaee3aeb30e796319f158e62fd8bbacb7e90aa6453f95c43054d031f0fbc96d79af",
+        "decrypted_plaintext": "COLD-BOOT RSA-4096 DECRYPTED AT 20% KNOWN BITS (79% ERASED)!",
+        "actual_delta": 0.2095,
+        "erased_pct": 79.05,
+        "k_recovery_ms": 148.53,
+        "total_end_to_end_s": 2.02425,
+        "total_nodes_all_orderings": 43702220
+      },
+      "zeromul_v2_cpu_mc": {
+        "solved": true,
+        "timed_out": false,
+        "overflowed": false,
+        "device": "CPU_ZEROMUL_V2_64B_12T",
+        "rsa_bits": 4096,
+        "total_nodes": 28345572,
+        "peak_frontier": 965696,
+        "elapsed_s": 2.82479,
+        "mnodes_per_sec": 10.035,
+        "p_hex": "b7c6f9aa9a1dfac40445af0491d644844a8f8e618cb298dda717f50a7dc5226ef094cd4b002b68c8806aab3ffd83b569d78217876fdc53859088f20a05dbb51a0e8a1ab6642c2eb6b450d4a77def588b3ce1b34701879c0570cc76289bd7f38b3ddab6b5edb6ce2f0d8eb596c8965f789eb22b5a9059e86a9d97fce60131d9b69d4615766cd44f91fda536a3a434d6f9e7fb3f46c9374388167dd69a83f614dc87a152f460ca36fe3d3db70b0d99ed2025318bf27b8859751414f6b506d002dba02bff2f31bfa6af28b58ab4d47a9a78c4e08e67b822b63b4e6980ee651011cb0b8e90e9f6466d5fdae85d0928398f9f4ba71ab7ac0504a56cc6be1805fdf80d",
+        "q_hex": "ebd2f78c1f78eafdaaacf5ae4d812a2432a6a300394f635b76fb66e635c62f4b6cb360aa2e7a82c17e0cb49451cf9056aaa4f008ad944f0ceb270e4273aaeae08db4a13e04cb788c3731936a228f7d5b979ba5b254a0941bb93f53d645ba422d0c70d625eb12d315e056f073ac39f6e6031dd09cba422f7d46d273d347ce476947691992bb288fea652b142abca8e5f517f11a8ac4abf0ada8b8d0c191fe710c55cc5d616e736004c194cd4e28a64a15ce9562fc814297bccf3bcbb2ea20d69f060fb4dbf2e2e083fde2dfc709984e9799359b3699408f87385fcabd6f12bbaee3aeb30e796319f158e62fd8bbacb7e90aa6453f95c43054d031f0fbc96d79af",
+        "decrypted_plaintext": "COLD-BOOT RSA-4096 DECRYPTED AT 20% KNOWN BITS (79% ERASED)!",
+        "actual_delta": 0.2095,
+        "erased_pct": 79.05,
+        "k_recovery_ms": 149.04,
+        "total_end_to_end_s": 2.97383,
+        "total_nodes_all_orderings": 28345572
+      },
+      "classic_gmp_mc": {
+        "solved": true,
+        "timed_out": false,
+        "device": "CLASSIC_HS_GMP_12T",
+        "rsa_bits": 4096,
+        "total_nodes": 49812156,
+        "peak_frontier": 968252,
+        "elapsed_s": 10.45184,
+        "mnodes_per_sec": 4.766,
+        "p_hex": "b7c6f9aa9a1dfac40445af0491d644844a8f8e618cb298dda717f50a7dc5226ef094cd4b002b68c8806aab3ffd83b569d78217876fdc53859088f20a05dbb51a0e8a1ab6642c2eb6b450d4a77def588b3ce1b34701879c0570cc76289bd7f38b3ddab6b5edb6ce2f0d8eb596c8965f789eb22b5a9059e86a9d97fce60131d9b69d4615766cd44f91fda536a3a434d6f9e7fb3f46c9374388167dd69a83f614dc87a152f460ca36fe3d3db70b0d99ed2025318bf27b8859751414f6b506d002dba02bff2f31bfa6af28b58ab4d47a9a78c4e08e67b822b63b4e6980ee651011cb0b8e90e9f6466d5fdae85d0928398f9f4ba71ab7ac0504a56cc6be1805fdf80d",
+        "q_hex": "ebd2f78c1f78eafdaaacf5ae4d812a2432a6a300394f635b76fb66e635c62f4b6cb360aa2e7a82c17e0cb49451cf9056aaa4f008ad944f0ceb270e4273aaeae08db4a13e04cb788c3731936a228f7d5b979ba5b254a0941bb93f53d645ba422d0c70d625eb12d315e056f073ac39f6e6031dd09cba422f7d46d273d347ce476947691992bb288fea652b142abca8e5f517f11a8ac4abf0ada8b8d0c191fe710c55cc5d616e736004c194cd4e28a64a15ce9562fc814297bccf3bcbb2ea20d69f060fb4dbf2e2e083fde2dfc709984e9799359b3699408f87385fcabd6f12bbaee3aeb30e796319f158e62fd8bbacb7e90aa6453f95c43054d031f0fbc96d79af",
+        "decrypted_plaintext": "COLD-BOOT RSA-4096 DECRYPTED AT 20% KNOWN BITS (79% ERASED)!",
+        "actual_delta": 0.2095,
+        "erased_pct": 79.05,
+        "k_recovery_ms": 148.27,
+        "total_end_to_end_s": 10.60011,
+        "total_nodes_all_orderings": 49812156
+      }
+    }
+  ]
+}
