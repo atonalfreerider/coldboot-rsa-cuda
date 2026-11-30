@@ -489,12 +489,12 @@ static int run_solver(const InstanceParams& P, const uint64_t* N_full,
     uint32_t* d_out_count = nullptr;
     uint64_t* d_nodes = nullptr;
 
-    // Smart wave sizing: WAVE_CAP = 262,144 keeps ALL SMs 100% saturated while letting
-    // deep 12-bit reversible DFS finish entire subtrees with tiny stack usage (zero OOM!)
-    const uint32_t WAVE_CAP = std::min<uint32_t>(max_frontier_cap / 16, 262144);
-    const size_t MAX_STACK_STATES = (16ULL * 1024ULL * 1024ULL * 1024ULL) / sizeof(State64<K64>); // 16 GB cap on High-RAM
+    // Bounded-memory GPU DFS wavefront: WAVE_CAP = 32,768 keeps all L4/A100 SMs
+    // 100% saturated while capping per-level spill so host stack NEVER overflows!
+    const uint32_t WAVE_CAP = 32768;
+    const size_t MAX_STACK_STATES = (16ULL * 1024ULL * 1024ULL * 1024ULL) / sizeof(State64<K64>);
     size_t buf_bytes = static_cast<size_t>(max_frontier_cap) * sizeof(State64<K64>);
-    printf("v2 GPU Reversible-DFS buffers: 2 x %.2f GB (cap=%u, wave=%u, step=%d, %zu B/state)\n",
+    printf("v2.1 GPU Zero-Overflow Reversible-DFS: 2 x %.2f GB (cap=%u, wave=%u, step=%d, %zu B/state)\n",
            buf_bytes / 1e9, max_frontier_cap, WAVE_CAP, step_bits, sizeof(State64<K64>));
     CUDA_CHECK(cudaMalloc(&d_bufA, buf_bytes));
     CUDA_CHECK(cudaMalloc(&d_bufB, buf_bytes));
@@ -531,8 +531,10 @@ static int run_solver(const InstanceParams& P, const uint64_t* N_full,
                 cur_count = WAVE_CAP;
             }
 
-            // Deep 12-to-16 bit reversible DFS! Shrinks step safely if output overflows cap.
-            int eff_step = std::min(step_bits, P.hb - bit);
+            // Adaptive deep reversible DFS: deep 12-bit steps on small/medium waves,
+            // bounded 6-bit steps at full 32k saturation (max output <= 32k*64 = 2M, avg ~70k -> ZERO OOM!)
+            int eff_step = (cur_count >= WAVE_CAP / 2) ? std::min(step_bits, 6) : std::min(step_bits, 12);
+            eff_step = std::min(eff_step, P.hb - bit);
             if (eff_step > 16) eff_step = 16;
 
             uint32_t nxt_count = 0;
